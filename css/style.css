@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&display=swap");
+
+header {
+  background: #070d1f;
+  padding: 1em;
+  text-align: center;
+}
+
+footer {
+  background: #000c41;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+}
+
+.title,
+.credits {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 900;
+  color: #ffffff;
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.4),
+    0 0 20px rgba(255, 224, 102, 0.4),
+    0 0 40px rgba(255, 224, 102, 0.4),
+    0 0 80px rgba(255, 204, 0, 0.4);
+}
+
+.title {
+  font-size: 1.2em;
+  padding-bottom: 0.2em;
+}
+
+.credits {
+  font-size: 0.8em;
+}
+
+.summer-sky,
+.winter-sky {
+  background: #070d1f;
+}
+
+.spring-sky {
+  background: linear-gradient(to bottom, #070d1f 50%, #000c41);
+}
+
+.summer-triangle {
+  background: url(../img/summer-triangle.png);
+}
+
+.winter-triangle {
+  background: url(../img/winter-triangle.png);
+}
+
+.spring-triangle {
+  background: url(../img/spring-triangle.png);
+}
+
+.stars {
+  background-size: cover;
+  background-position: center;
+  min-height: 52.65vw;
+}
+
+.lyrics-container {
+  margin: auto;
+  max-width: 1000px;
+  padding: 1em;
+  color: #fff;
+  line-height: 1.2;
+  font-family: serif;
+}
+
+@media (min-width: 780px) {
+  .title {
+    font-size: 1.5em;
+  }
+  .stars {
+    position: relative;
+  }
+  .lyrics-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+  }
+  .summer-sky .lyrics-container {
+    left: 30%;
+  }
+  .winter-sky .lyrics-container {
+    left: 47%;
+  }
+}
+
+@media (min-width: 900px) {
+  .lyrics-container {
+    font-size: 1.2em;
+  }
+}
+
+@media (min-width: 1200px) {
+  .title {
+    font-size: 1.8em;
+  }
+  .lyrics-container {
+    font-size: 1.5em;
+  }
+}
